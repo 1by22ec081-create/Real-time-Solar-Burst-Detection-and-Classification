@@ -1,5 +1,5 @@
 [README.txt](https://github.com/user-attachments/files/23857624/README.txt)
-Real-time Solar Burst Detection and Classification Using SDRbased
+Real-time Solar Burst Detection and Classification Using SDR based
 Digital Signal Processing and LSTM Networks
 
 ## Description
